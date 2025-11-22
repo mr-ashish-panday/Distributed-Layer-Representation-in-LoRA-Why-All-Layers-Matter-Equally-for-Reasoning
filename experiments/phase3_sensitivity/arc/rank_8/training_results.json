@@ -1,0 +1,56 @@
+{
+  "task_name": "arc",
+  "task_type": "reasoning",
+  "model_type": "lora",
+  "lora_rank": 8,
+  "model_info": {
+    "total_params": 125619456,
+    "trainable_params": 1179648,
+    "trainable_percent": 0.939064725769868,
+    "total_params_M": 125.619456,
+    "trainable_params_M": 1.179648
+  },
+  "num_epochs": 5,
+  "train_losses": [
+    2.18816781938076,
+    0.3137206805603845,
+    0.29761446299297467,
+    0.2909228857074465,
+    0.2871935806104115
+  ],
+  "eval_results": [
+    {
+      "loss": 0.3199681756245036,
+      "perplexity": 1.3770838975906372,
+      "epoch": 1
+    },
+    {
+      "loss": 0.2938948319274552,
+      "perplexity": 1.3416427373886108,
+      "epoch": 2
+    },
+    {
+      "loss": 0.28680990545117124,
+      "perplexity": 1.3321709632873535,
+      "epoch": 3
+    },
+    {
+      "loss": 0.2844842561856419,
+      "perplexity": 1.3290764093399048,
+      "epoch": 4
+    },
+    {
+      "loss": 0.2837544211319515,
+      "perplexity": 1.3281067609786987,
+      "epoch": 5
+    }
+  ],
+  "start_time": "2025-11-01T01:33:44.497047",
+  "end_time": "2025-11-01T01:37:45.886817",
+  "training_time_seconds": 241.389753,
+  "training_time_hours": 0.06705270916666667,
+  "final_results": {
+    "loss": 0.2837544211319515,
+    "perplexity": 1.3281067609786987
+  }
+}

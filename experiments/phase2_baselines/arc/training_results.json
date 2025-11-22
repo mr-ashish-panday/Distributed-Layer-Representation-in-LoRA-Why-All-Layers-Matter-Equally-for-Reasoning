@@ -1,0 +1,55 @@
+{
+  "task_name": "arc",
+  "task_type": "reasoning",
+  "model_type": "baseline",
+  "model_info": {
+    "total_params": 124439808,
+    "trainable_params": 124439808,
+    "trainable_percent": 100.0,
+    "total_params_M": 124.439808,
+    "trainable_params_M": 124.439808
+  },
+  "num_epochs": 5,
+  "train_losses": [
+    0.6975762223558767,
+    0.23104488626122474,
+    0.16774669896279062,
+    0.11798130603773253,
+    0.08588325352008853
+  ],
+  "eval_results": [
+    {
+      "loss": 0.28846333839860905,
+      "perplexity": 1.3343753814697266,
+      "epoch": 1
+    },
+    {
+      "loss": 0.28781616748595723,
+      "perplexity": 1.3335121870040894,
+      "epoch": 2
+    },
+    {
+      "loss": 0.30691745431244777,
+      "perplexity": 1.3592287302017212,
+      "epoch": 3
+    },
+    {
+      "loss": 0.3412630520507592,
+      "perplexity": 1.4067232608795166,
+      "epoch": 4
+    },
+    {
+      "loss": 0.3723267471911956,
+      "perplexity": 1.4511070251464844,
+      "epoch": 5
+    }
+  ],
+  "start_time": "2025-10-31T11:47:45.432614",
+  "end_time": "2025-10-31T11:52:03.746754",
+  "training_time_seconds": 258.314124,
+  "training_time_hours": 0.07175392333333333,
+  "final_results": {
+    "loss": 0.3723267471911956,
+    "perplexity": 1.4511070251464844
+  }
+}

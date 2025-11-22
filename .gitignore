@@ -1,0 +1,78 @@
+# Python environment
+venv/
+env/
+ENV/
+.venv
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Model files
+*.h5
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.pb
+*.tflite
+*.safetensors
+*.bin
+models/
+checkpoints/
+saved_models/
+model_checkpoints/
+fine_tuned_models/
+lora_models/
+base_models/
+pretrained_models/
+
+# Large data files
+*.csv
+*.parquet
+*.feather
+data/raw/
+data/processed/
+datasets/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment files
+.env
+.env.local
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Cache
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Wandb (if using for experiment tracking)
+wandb/
+
+# Other
+.DS_Store
+Thumbs.db
+
+# Large log files (over 50MB)
+phase3_training.log
+phase4a_training.log
+
+# Large log files (over 50MB)
+phase3_training.log
+phase4a_training.log

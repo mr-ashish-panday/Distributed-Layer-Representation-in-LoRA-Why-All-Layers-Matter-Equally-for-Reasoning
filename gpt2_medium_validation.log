@@ -1,0 +1,90 @@
+nohup: ignoring input
+======================================================================
+GPT-2 MEDIUM VALIDATION
+Testing if findings scale to larger models (355M params)
+======================================================================
+
+======================================================================
+TASK: GSM8K - BASELINE
+======================================================================
+
+======================================================================
+EXPERIMENT: GPT-2 Medium | gsm8k | baseline
+======================================================================
+
+Preparing data...
+
+============================================================
+Preparing data for: gsm8k (reasoning)
+============================================================
+
+Loading gsm8k (train split)...
+  ✓ Loaded 7473 examples
+  ✓ Formatted 7473 examples
+
+Loading gsm8k (test split)...
+  ✓ Loaded 1319 examples
+  ✓ Formatted 1319 examples
+
+Tokenizing 7473 examples...
+  ✓ Tokenized: torch.Size([7473, 512])
+  ✓ Created DataLoader: 935 batches
+
+Tokenizing 1319 examples...
+  ✓ Tokenized: torch.Size([1319, 512])
+  ✓ Created DataLoader: 165 batches
+
+✓ Data preparation complete for gsm8k
+
+Loading GPT-2 Medium (355M params)...
+  ✓ Total parameters: 354.8M
+  ✓ Device: cuda
+
+Training for 5 epochs...
+Epoch 1/5:   0%|          | 0/935 [00:00<?, ?it/s]Epoch 1/5:   0%|          | 0/935 [00:00<?, ?it/s]
+/home/ashish/paper9_reasoning_compression/venv/lib/python3.12/site-packages/peft/tuners/lora/layer.py:2174: UserWarning: fan_in_fan_out is set to False but the target module is `Conv1D`. Setting fan_in_fan_out to True.
+  warnings.warn(
+
+✗ Baseline failed for gsm8k: CUDA out of memory. Tried to allocate 64.00 MiB. GPU 0 has a total capacity of 11.76 GiB of which 59.31 MiB is free. Including non-PyTorch memory, this process has 11.69 GiB memory in use. Of the allocated memory 11.38 GiB is allocated by PyTorch, and 18.66 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+======================================================================
+TASK: GSM8K - LoRA RANK 8
+======================================================================
+
+======================================================================
+EXPERIMENT: GPT-2 Medium | gsm8k | lora
+LoRA rank: 8
+======================================================================
+
+Preparing data...
+
+============================================================
+Preparing data for: gsm8k (reasoning)
+============================================================
+
+Loading gsm8k (train split)...
+  ✓ Loaded 7473 examples
+  ✓ Formatted 7473 examples
+
+Loading gsm8k (test split)...
+  ✓ Loaded 1319 examples
+  ✓ Formatted 1319 examples
+
+Tokenizing 7473 examples...
+  ✓ Tokenized: torch.Size([7473, 512])
+  ✓ Created DataLoader: 935 batches
+
+Tokenizing 1319 examples...
+  ✓ Tokenized: torch.Size([1319, 512])
+  ✓ Created DataLoader: 165 batches
+
+✓ Data preparation complete for gsm8k
+
+Loading GPT-2 Medium with LoRA (rank=8)...
+  ✓ LoRA rank: 8
+  ✓ Total parameters: 358.0M
+  ✓ Trainable parameters: 3.15M (0.88%)
+  ✓ Device: cuda
+
+Training for 5 epochs...
+Epoch 1/5:   0%|          | 0/935 [00:00<?, ?it/s]Epoch 1/5:   0%|          | 0/935 [00:00<?, ?it/s]

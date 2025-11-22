@@ -1,0 +1,81 @@
+{
+  "download_date": "2025-10-31T11:06:29.257694",
+  "datasets": [
+    {
+      "name": "gsm8k",
+      "config": "main",
+      "task_type": "reasoning",
+      "train_size": 7473,
+      "test_size": 1319,
+      "features": [
+        "question",
+        "answer"
+      ],
+      "status": "success"
+    },
+    {
+      "name": "ai2_arc",
+      "config": "ARC-Challenge",
+      "task_type": "reasoning",
+      "train_size": 1119,
+      "test_size": 1172,
+      "features": [
+        "id",
+        "question",
+        "choices",
+        "answerKey"
+      ],
+      "status": "success"
+    },
+    {
+      "name": "hotpot_qa",
+      "config": "distractor",
+      "task_type": "reasoning",
+      "train_size": 90447,
+      "test_size": 7405,
+      "features": [
+        "id",
+        "question",
+        "answer",
+        "type",
+        "level",
+        "supporting_facts",
+        "context"
+      ],
+      "status": "success"
+    },
+    {
+      "name": "glue",
+      "config": "sst2",
+      "task_type": "control",
+      "train_size": 67349,
+      "test_size": 872,
+      "features": [
+        "sentence",
+        "label",
+        "idx"
+      ],
+      "status": "success"
+    },
+    {
+      "name": "squad",
+      "config": null,
+      "task_type": "control",
+      "train_size": 87599,
+      "test_size": 10570,
+      "features": [
+        "id",
+        "title",
+        "context",
+        "question",
+        "answers"
+      ],
+      "status": "success"
+    }
+  ],
+  "summary": {
+    "total": 5,
+    "successful": 5,
+    "failed": 0
+  }
+}

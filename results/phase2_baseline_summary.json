@@ -1,0 +1,283 @@
+{
+  "phase": "phase2_baselines",
+  "start_time": "2025-10-31T11:24:30.579318",
+  "end_time": "2025-10-31T23:52:06.947974",
+  "total_time_hours": 12.460102404444443,
+  "results": {
+    "gsm8k": {
+      "task_name": "gsm8k",
+      "task_type": "reasoning",
+      "model_type": "baseline",
+      "model_info": {
+        "total_params": 124439808,
+        "trainable_params": 124439808,
+        "trainable_percent": 100.0,
+        "total_params_M": 124.439808,
+        "trainable_params_M": 124.439808
+      },
+      "num_epochs": 5,
+      "train_losses": [
+        0.3596437959906889,
+        0.24377942467755812,
+        0.20099694631635187,
+        0.16349928083426174,
+        0.1339178486144479
+      ],
+      "eval_results": [
+        {
+          "loss": 0.28993716330239266,
+          "perplexity": 1.33634352684021,
+          "epoch": 1
+        },
+        {
+          "loss": 0.2881689089717287,
+          "perplexity": 1.3339825868606567,
+          "epoch": 2
+        },
+        {
+          "loss": 0.29567328384428315,
+          "perplexity": 1.3440309762954712,
+          "epoch": 3
+        },
+        {
+          "loss": 0.31791179351734394,
+          "perplexity": 1.3742550611495972,
+          "epoch": 4
+        },
+        {
+          "loss": 0.3442875121579026,
+          "perplexity": 1.4109842777252197,
+          "epoch": 5
+        }
+      ],
+      "start_time": "2025-10-31T11:24:52.224175",
+      "end_time": "2025-10-31T11:47:15.749728",
+      "training_time_seconds": 1343.525535,
+      "training_time_hours": 0.3732015375,
+      "final_results": {
+        "loss": 0.3442875121579026,
+        "perplexity": 1.4109842777252197
+      }
+    },
+    "arc": {
+      "task_name": "arc",
+      "task_type": "reasoning",
+      "model_type": "baseline",
+      "model_info": {
+        "total_params": 124439808,
+        "trainable_params": 124439808,
+        "trainable_percent": 100.0,
+        "total_params_M": 124.439808,
+        "trainable_params_M": 124.439808
+      },
+      "num_epochs": 5,
+      "train_losses": [
+        0.6975762223558767,
+        0.23104488626122474,
+        0.16774669896279062,
+        0.11798130603773253,
+        0.08588325352008853
+      ],
+      "eval_results": [
+        {
+          "loss": 0.28846333839860905,
+          "perplexity": 1.3343753814697266,
+          "epoch": 1
+        },
+        {
+          "loss": 0.28781616748595723,
+          "perplexity": 1.3335121870040894,
+          "epoch": 2
+        },
+        {
+          "loss": 0.30691745431244777,
+          "perplexity": 1.3592287302017212,
+          "epoch": 3
+        },
+        {
+          "loss": 0.3412630520507592,
+          "perplexity": 1.4067232608795166,
+          "epoch": 4
+        },
+        {
+          "loss": 0.3723267471911956,
+          "perplexity": 1.4511070251464844,
+          "epoch": 5
+        }
+      ],
+      "start_time": "2025-10-31T11:47:45.432614",
+      "end_time": "2025-10-31T11:52:03.746754",
+      "training_time_seconds": 258.314124,
+      "training_time_hours": 0.07175392333333333,
+      "final_results": {
+        "loss": 0.3723267471911956,
+        "perplexity": 1.4511070251464844
+      }
+    },
+    "hotpotqa": {
+      "task_name": "hotpotqa",
+      "task_type": "reasoning",
+      "model_type": "baseline",
+      "model_info": {
+        "total_params": 124439808,
+        "trainable_params": 124439808,
+        "trainable_percent": 100.0,
+        "total_params_M": 124.439808,
+        "trainable_params_M": 124.439808
+      },
+      "num_epochs": 5,
+      "train_losses": [
+        0.20556144606320073,
+        0.16891297747840844,
+        0.1442560769970778,
+        0.1215254738772024,
+        0.10227323610875304
+      ],
+      "eval_results": [
+        {
+          "loss": 0.175072503189675,
+          "perplexity": 1.1913325786590576,
+          "epoch": 1
+        },
+        {
+          "loss": 0.16936250940190536,
+          "perplexity": 1.1845494508743286,
+          "epoch": 2
+        },
+        {
+          "loss": 0.170697405355023,
+          "perplexity": 1.1861318349838257,
+          "epoch": 3
+        },
+        {
+          "loss": 0.1768522053216755,
+          "perplexity": 1.1934547424316406,
+          "epoch": 4
+        },
+        {
+          "loss": 0.18393345709817713,
+          "perplexity": 1.201935887336731,
+          "epoch": 5
+        }
+      ],
+      "start_time": "2025-10-31T11:54:36.825291",
+      "end_time": "2025-10-31T16:16:58.404408",
+      "training_time_seconds": 15741.579099,
+      "training_time_hours": 4.372660860833333,
+      "final_results": {
+        "loss": 0.18393345709817713,
+        "perplexity": 1.201935887336731
+      }
+    },
+    "sst2": {
+      "task_name": "sst2",
+      "task_type": "control",
+      "model_type": "baseline",
+      "model_info": {
+        "total_params": 124439808,
+        "trainable_params": 124439808,
+        "trainable_percent": 100.0,
+        "total_params_M": 124.439808,
+        "trainable_params_M": 124.439808
+      },
+      "num_epochs": 5,
+      "train_losses": [
+        0.08154675444938293,
+        0.040909859500599735,
+        0.03226324694178275,
+        0.028296266234539468,
+        0.02561837777850258
+      ],
+      "eval_results": [
+        {
+          "loss": 0.2569108643663039,
+          "perplexity": 1.2929298877716064,
+          "epoch": 1
+        },
+        {
+          "loss": 0.2871256526730476,
+          "perplexity": 1.3325916528701782,
+          "epoch": 2
+        },
+        {
+          "loss": 0.3076824205457617,
+          "perplexity": 1.3602689504623413,
+          "epoch": 3
+        },
+        {
+          "loss": 0.31704523366525633,
+          "perplexity": 1.373064637184143,
+          "epoch": 4
+        },
+        {
+          "loss": 0.326039394927681,
+          "perplexity": 1.385469913482666,
+          "epoch": 5
+        }
+      ],
+      "start_time": "2025-10-31T16:19:39.820846",
+      "end_time": "2025-10-31T19:30:21.033936",
+      "training_time_seconds": 11441.213074,
+      "training_time_hours": 3.1781147427777774,
+      "final_results": {
+        "loss": 0.326039394927681,
+        "perplexity": 1.385469913482666
+      }
+    },
+    "squad": {
+      "task_name": "squad",
+      "task_type": "control",
+      "model_type": "baseline",
+      "model_info": {
+        "total_params": 124439808,
+        "trainable_params": 124439808,
+        "trainable_percent": 100.0,
+        "total_params_M": 124.439808,
+        "trainable_params_M": 124.439808
+      },
+      "num_epochs": 5,
+      "train_losses": [
+        0.6390656956717304,
+        0.34449401573367316,
+        0.20126766090387624,
+        0.13376069328760448,
+        0.10085629258832159
+      ],
+      "eval_results": [
+        {
+          "loss": 0.9716004408253484,
+          "perplexity": 2.642169713973999,
+          "epoch": 1
+        },
+        {
+          "loss": 1.1717839555958576,
+          "perplexity": 3.227745532989502,
+          "epoch": 2
+        },
+        {
+          "loss": 1.3324388585725457,
+          "perplexity": 3.790276050567627,
+          "epoch": 3
+        },
+        {
+          "loss": 1.4390648233277354,
+          "perplexity": 4.216750621795654,
+          "epoch": 4
+        },
+        {
+          "loss": 1.4813596705445362,
+          "perplexity": 4.398922920227051,
+          "epoch": 5
+        }
+      ],
+      "start_time": "2025-10-31T19:33:41.246055",
+      "end_time": "2025-10-31T23:50:09.510702",
+      "training_time_seconds": 15388.264626,
+      "training_time_hours": 4.274517951666667,
+      "final_results": {
+        "loss": 1.4813596705445362,
+        "perplexity": 4.398922920227051
+      }
+    }
+  }
+}

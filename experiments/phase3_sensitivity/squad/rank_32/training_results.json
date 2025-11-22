@@ -1,0 +1,56 @@
+{
+  "task_name": "squad",
+  "task_type": "control",
+  "model_type": "lora",
+  "lora_rank": 32,
+  "model_info": {
+    "total_params": 129158400,
+    "trainable_params": 4718592,
+    "trainable_percent": 3.653337297458005,
+    "total_params_M": 129.1584,
+    "trainable_params_M": 4.718592
+  },
+  "num_epochs": 5,
+  "train_losses": [
+    0.7679213407322696,
+    0.7070532554632997,
+    0.6809824400105977,
+    0.6635107636097903,
+    0.6517422916083575
+  ],
+  "eval_results": [
+    {
+      "loss": 0.7558423068582921,
+      "perplexity": 2.1294045448303223,
+      "epoch": 1
+    },
+    {
+      "loss": 0.768716049289018,
+      "perplexity": 2.1569950580596924,
+      "epoch": 2
+    },
+    {
+      "loss": 0.7797248806922771,
+      "perplexity": 2.1808722019195557,
+      "epoch": 3
+    },
+    {
+      "loss": 0.7855395274109992,
+      "perplexity": 2.1935901641845703,
+      "epoch": 4
+    },
+    {
+      "loss": 0.7888131506639602,
+      "perplexity": 2.2007830142974854,
+      "epoch": 5
+    }
+  ],
+  "start_time": "2025-11-02T20:34:55.337652",
+  "end_time": "2025-11-03T00:26:28.334084",
+  "training_time_seconds": 13892.996415,
+  "training_time_hours": 3.8591656708333333,
+  "final_results": {
+    "loss": 0.7888131506639602,
+    "perplexity": 2.2007830142974854
+  }
+}

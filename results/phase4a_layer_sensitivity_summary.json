@@ -1,0 +1,389 @@
+{
+  "phase": "phase4a_layer_sensitivity_fixed",
+  "start_time": "2025-11-04T12:57:02.564573",
+  "end_time": "2025-11-05T17:52:53.994610",
+  "total_time_hours": 28.930952788055556,
+  "fix_description": "Apply LoRA to all layers, then freeze specific layer's LoRA parameters",
+  "results": {
+    "gsm8k": {
+      "task_name": "gsm8k",
+      "task_type": "reasoning",
+      "base_rank": 8,
+      "num_epochs": 3,
+      "layer_results": {
+        "layer_0": {
+          "layer_idx": 0,
+          "perplexity": 1.3334704637527466,
+          "loss": 0.2877848985520276,
+          "training_time_seconds": 661.679997,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_1": {
+          "layer_idx": 1,
+          "perplexity": 1.3335051536560059,
+          "loss": 0.2878109013492411,
+          "training_time_seconds": 688.850798,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_2": {
+          "layer_idx": 2,
+          "perplexity": 1.3336232900619507,
+          "loss": 0.28789951584555884,
+          "training_time_seconds": 689.205846,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_3": {
+          "layer_idx": 3,
+          "perplexity": 1.3332388401031494,
+          "loss": 0.2876111960772312,
+          "training_time_seconds": 687.210917,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_4": {
+          "layer_idx": 4,
+          "perplexity": 1.3333144187927246,
+          "loss": 0.28766792290138476,
+          "training_time_seconds": 688.095851,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_5": {
+          "layer_idx": 5,
+          "perplexity": 1.3336467742919922,
+          "loss": 0.28791711547157983,
+          "training_time_seconds": 689.021279,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_6": {
+          "layer_idx": 6,
+          "perplexity": 1.3339027166366577,
+          "loss": 0.2881090212952007,
+          "training_time_seconds": 688.477517,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_7": {
+          "layer_idx": 7,
+          "perplexity": 1.3340096473693848,
+          "loss": 0.2881891791567658,
+          "training_time_seconds": 688.857776,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_8": {
+          "layer_idx": 8,
+          "perplexity": 1.3340048789978027,
+          "loss": 0.28818558364203484,
+          "training_time_seconds": 688.422607,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_9": {
+          "layer_idx": 9,
+          "perplexity": 1.3344860076904297,
+          "loss": 0.28854621666850466,
+          "training_time_seconds": 688.766369,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_10": {
+          "layer_idx": 10,
+          "perplexity": 1.3339972496032715,
+          "loss": 0.2881798722527244,
+          "training_time_seconds": 688.836556,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_11": {
+          "layer_idx": 11,
+          "perplexity": 1.3351324796676636,
+          "loss": 0.28903048688715155,
+          "training_time_seconds": 688.505845,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        }
+      },
+      "start_time": "2025-11-04T12:57:23.723936",
+      "end_time": "2025-11-04T15:15:05.687225"
+    },
+    "squad": {
+      "task_name": "squad",
+      "task_type": "control",
+      "base_rank": 8,
+      "num_epochs": 3,
+      "layer_results": {
+        "layer_0": {
+          "layer_idx": 0,
+          "perplexity": 2.113231658935547,
+          "loss": 0.7482183607867193,
+          "training_time_seconds": 7697.082267,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_1": {
+          "layer_idx": 1,
+          "perplexity": 2.113179922103882,
+          "loss": 0.7481938523892736,
+          "training_time_seconds": 8011.50766,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_2": {
+          "layer_idx": 2,
+          "perplexity": 2.1129932403564453,
+          "loss": 0.7481055005866353,
+          "training_time_seconds": 8003.917384,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_3": {
+          "layer_idx": 3,
+          "perplexity": 2.11286997795105,
+          "loss": 0.7480471732261141,
+          "training_time_seconds": 8001.603566,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_4": {
+          "layer_idx": 4,
+          "perplexity": 2.1119515895843506,
+          "loss": 0.7476124248147552,
+          "training_time_seconds": 7979.607981,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_5": {
+          "layer_idx": 5,
+          "perplexity": 2.1123783588409424,
+          "loss": 0.7478144956744204,
+          "training_time_seconds": 7977.793011,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_6": {
+          "layer_idx": 6,
+          "perplexity": 2.111961841583252,
+          "loss": 0.747617304280017,
+          "training_time_seconds": 7976.929921,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_7": {
+          "layer_idx": 7,
+          "perplexity": 2.112048864364624,
+          "loss": 0.7476585425335052,
+          "training_time_seconds": 7981.849727,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_8": {
+          "layer_idx": 8,
+          "perplexity": 2.1121530532836914,
+          "loss": 0.7477078349435203,
+          "training_time_seconds": 8013.099406,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_9": {
+          "layer_idx": 9,
+          "perplexity": 2.1118972301483154,
+          "loss": 0.7475867218446443,
+          "training_time_seconds": 8020.193615,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_10": {
+          "layer_idx": 10,
+          "perplexity": 2.111564874649048,
+          "loss": 0.7474293885766649,
+          "training_time_seconds": 7996.062095,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        },
+        "layer_11": {
+          "layer_idx": 11,
+          "perplexity": 2.1120545864105225,
+          "loss": 0.7476612351124658,
+          "training_time_seconds": 8011.771394,
+          "model_info": {
+            "total_params": 125619456,
+            "trainable_params": 1081344,
+            "trainable_percent": 0.8608093319557123,
+            "total_params_M": 125.619456,
+            "trainable_params_M": 1.081344,
+            "frozen_lora_params": 8,
+            "total_lora_params": 96
+          }
+        }
+      },
+      "start_time": "2025-11-04T15:17:56.878316",
+      "end_time": "2025-11-05T17:52:53.883801"
+    }
+  }
+}

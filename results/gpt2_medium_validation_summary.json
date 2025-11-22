@@ -1,0 +1,22 @@
+{
+  "experiment": "gpt2_medium_validation",
+  "model": "gpt2-medium (355M parameters)",
+  "purpose": "Validate that findings scale to larger models (LoRA only)",
+  "start_time": "2025-11-06T13:12:02.806823",
+  "end_time": "2025-11-06T13:15:25.969257",
+  "total_time_hours": 0.05643400944444444,
+  "results": {
+    "gsm8k": {
+      "lora_rank_8": {
+        "status": "failed",
+        "error": "CUDA out of memory. Tried to allocate 64.00 MiB. GPU 0 has a total capacity of 11.76 GiB of which 7.31 MiB is free. Including non-PyTorch memory, this process has 11.74 GiB memory in use. Of the allocated memory 11.44 GiB is allocated by PyTorch, and 5.94 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      }
+    },
+    "squad": {
+      "lora_rank_8": {
+        "status": "failed",
+        "error": "CUDA out of memory. Tried to allocate 64.00 MiB. GPU 0 has a total capacity of 11.76 GiB of which 3.31 MiB is free. Including non-PyTorch memory, this process has 11.75 GiB memory in use. Of the allocated memory 11.44 GiB is allocated by PyTorch, and 9.94 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      }
+    }
+  }
+}
